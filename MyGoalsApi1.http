@@ -1,0 +1,33 @@
+@MyGoalsApi1_HostAddress = http://localhost:5223
+
+GET {{MyGoalsApi1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{MyGoalsApi1_HostAddress}}/api/goals
+Content-Type: application/json
+
+{
+  "title": "",
+  "isDone": false
+}
+
+###
+
+GET {{MyGoalsApi1_HostAddress}}/api/goals/2
+
+###
+
+PUT {{MyGoalsApi1_HostAddress}}/api/goals/1
+Content-Type: application/json
+
+{
+  "id": 999,
+  "title": "Закрити GRUD і перейти до фільтрів",
+  "isDone": true
+}
+
+###
+
+DELETE {{MyGoalsApi1_HostAddress}}/api/goals/2

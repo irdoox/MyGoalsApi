@@ -1,0 +1,9 @@
+﻿namespace MyGoalsApi1.Models
+{
+    public class GoalItem
+    {
+        public int Id { get; set; }
+        public string Title { get; set; } = "";
+        public bool IsDone { get; set; }
+    }
+}
